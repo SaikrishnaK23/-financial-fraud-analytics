@@ -1,0 +1,6 @@
+LOAD DATA INFILE 'fraud_transactions.csv'
+INTO TABLE transactions
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
